@@ -1,82 +1,236 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Kemilly Nantes | Lash Designer</title>
+
 <style>
-*{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#080808;color:#fff}
-header{text-align:center;padding:38px 20px;background:#111}
-.logo{font-size:48px;font-weight:bold;letter-spacing:5px}
-header p{letter-spacing:4px;font-size:12px;margin-top:8px}
-.hero{text-align:center;padding:65px 20px;background:linear-gradient(#000b,#000b),url('') center/cover}
-.hero h1{font-size:32px;margin-bottom:15px}
-.hero p{color:#ccc;line-height:1.7}
-h2{text-align:center;font-size:25px;margin:35px 0 20px}
-.container{max-width:850px;margin:auto;padding:15px}
-.servico{background:#171717;border:1px solid #333;padding:18px;margin:12px 0;border-radius:10px;display:flex;justify-content:space-between;gap:10px}
-.servico span{color:#ddd}
-.preco{font-weight:bold;white-space:nowrap}
-.info{text-align:center;color:#ccc;line-height:2;padding:20px}
-.botao{display:block;text-align:center;background:#fff;color:#000;text-decoration:none;padding:17px;border-radius:8px;font-weight:bold;margin:25px auto;max-width:400px}
-footer{text-align:center;padding:30px;color:#888;font-size:13px}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #080808;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  text-align: center;
+  padding: 35px 15px;
+  border-bottom: 1px solid #333;
+}
+
+.logo {
+  font-size: 42px;
+  letter-spacing: 7px;
+  font-weight: 300;
+}
+
+header p {
+  color: #aaa;
+  letter-spacing: 4px;
+  font-size: 11px;
+  margin-top: 10px;
+}
+
+nav {
+  text-align: center;
+  padding: 18px 5px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 9px;
+  font-size: 12px;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 20px;
+  background: linear-gradient(#000, #171717);
+}
+
+.hero h1 {
+  font-size: 32px;
+  letter-spacing: 2px;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  color: #bbb;
+  line-height: 1.7;
+}
+
+.botao {
+  display: inline-block;
+  background: white;
+  color: black;
+  padding: 15px 25px;
+  margin-top: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 3px;
+}
+
+section {
+  padding: 45px 18px;
+  max-width: 1000px;
+  margin: auto;
+}
+
+h2 {
+  text-align: center;
+  font-size: 25px;
+  letter-spacing: 3px;
+  margin-bottom: 30px;
+}
+
+.galeria {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+}
+
+.galeria img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.servico {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 16px 5px;
+  border-bottom: 1px solid #333;
+  color: #ddd;
+}
+
+.servico strong {
+  color: white;
+  white-space: nowrap;
+}
+
+.info {
+  text-align: center;
+  color: #bbb;
+  line-height: 2;
+}
+
+footer {
+  text-align: center;
+  padding: 30px 15px;
+  border-top: 1px solid #333;
+  color: #888;
+  font-size: 13px;
+}
+
+@media (min-width: 650px) {
+  .galeria {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .galeria img {
+    height: 300px;
+  }
+}
 </style>
 </head>
+
 <body>
 
 <header>
-<div class="logo">KN</div>
-<p>KEMILLY NANTES</p>
-<p>LASH DESIGNER</p>
+  <div class="logo">KN</div>
+  <p>KEMILLY NANTES</p>
+  <p>LASH DESIGNER</p>
 </header>
 
-<section class="hero">
-<h1>Realce sua beleza.</h1>
-<p>Olhares marcantes, beleza e autoestima.<br>Seu momento de cuidado começa aqui.</p>
+<nav>
+  <a href="#galeria">FOTOS</a>
+  <a href="#servicos">SERVIÇOS</a>
+  <a href="#horarios">HORÁRIOS</a>
+</nav>
+
+<div class="hero">
+  <h1>Realce sua beleza.</h1>
+  <p>
+    Seu olhar merece um cuidado especial.<br>
+    Beleza, delicadeza e autoestima em cada detalhe.
+  </p>
+  <a class="botao" href="https://www.instagram.com/kemillynanteslash/">
+    AGENDAR PELO INSTAGRAM
+  </a>
+</div>
+
+<section id="galeria">
+  <h2>TRABALHOS</h2>
+
+  <div class="galeria">
+    <img src="IMG_0346.png" alt="Trabalho de cílios 1">
+    <img src="IMG_0347.png" alt="Trabalho de cílios 2">
+    <img src="IMG_0348.png" alt="Trabalho de cílios 3">
+    <img src="IMG_0349.png" alt="Trabalho de cílios 4">
+    <img src="IMG_0350.png" alt="Trabalho de cílios 5">
+    <img src="IMG_0351.png" alt="Trabalho de cílios 6">
+    <img src="IMG_0352.png" alt="Trabalho de cílios 7">
+  </div>
 </section>
 
-<div class="container">
-<h2>Aplicações de cílios</h2>
+<section id="servicos">
+  <h2>APLICAÇÕES</h2>
 
-<div class="servico"><span>Volume Express</span><div class="preco">R$ 120</div></div>
-<div class="servico"><span>Mega Brasileiro (Capping)</span><div class="preco">R$ 180</div></div>
-<div class="servico"><span>Fox Eyes</span><div class="preco">R$ 160</div></div>
-<div class="servico"><span>Mega Fox (Capping)</span><div class="preco">R$ 190</div></div>
-<div class="servico"><span>Volume Luxo (5D)</span><div class="preco">R$ 140</div></div>
-<div class="servico"><span>Efeito Sirena</span><div class="preco">R$ 150</div></div>
+  <div class="servico"><span>Volume Express</span><strong>R$ 120</strong></div>
+  <div class="servico"><span>Mega Brasileiro (Capping)</span><strong>R$ 180</strong></div>
+  <div class="servico"><span>Fox Eyes</span><strong>R$ 160</strong></div>
+  <div class="servico"><span>Mega Fox (Capping)</span><strong>R$ 190</strong></div>
+  <div class="servico"><span>Volume Luxo (5D)</span><strong>R$ 140</strong></div>
+  <div class="servico"><span>Efeito Sirena</span><strong>R$ 150</strong></div>
 
-<h2>Design de sobrancelhas</h2>
-<div class="servico"><span>Design com tintura</span><div class="preco">R$ 50</div></div>
-<div class="servico"><span>Design com henna</span><div class="preco">R$ 40</div></div>
-<div class="servico"><span>Design comum</span><div class="preco">R$ 30</div></div>
+  <h2 style="margin-top:40px">DESIGN</h2>
 
-<h2>Manutenções</h2>
-<div class="servico"><span>Express</span><div class="preco">R$ 90</div></div>
-<div class="servico"><span>Fox Eyes</span><div class="preco">R$ 120</div></div>
-<div class="servico"><span>Luxo</span><div class="preco">R$ 120</div></div>
-<div class="servico"><span>Sirena</span><div class="preco">R$ 120</div></div>
+  <div class="servico"><span>Design com tintura</span><strong>R$ 50</strong></div>
+  <div class="servico"><span>Design com henna</span><strong>R$ 40</strong></div>
+  <div class="servico"><span>Design comum</span><strong>R$ 30</strong></div>
 
-<h2>Horários</h2>
-<div class="info">
-Segunda a sábado<br>
-07:00 às 20:00<br>
-Domingo: fechado
-</div>
+  <h2 style="margin-top:40px">MANUTENÇÕES</h2>
 
-<h2>Agende seu horário</h2>
-<div class="info">
-Escolha seu procedimento e entre em contato para solicitar seu agendamento.
-</div>
+  <div class="servico"><span>Express</span><strong>R$ 90</strong></div>
+  <div class="servico"><span>Fox Eyes</span><strong>R$ 120</strong></div>
+  <div class="servico"><span>Luxo</span><strong>R$ 120</strong></div>
+  <div class="servico"><span>Sirena</span><strong>R$ 120</strong></div>
+</section>
 
-<a class="botao" href="https://www.instagram.com/kemillynanteslash/" target="_blank">CONHEÇA MEU TRABALHO</a>
+<section id="horarios">
+  <h2>HORÁRIOS</h2>
+  <div class="info">
+    Segunda a sábado<br>
+    07:00 às 20:00<br>
+    Domingo: fechado
+  </div>
+</section>
+
+<section>
+  <h2>VAMOS REALÇAR SEU OLHAR?</h2>
+  <div class="info">
+    Entre em contato e solicite seu agendamento.
+  </div>
+  <div style="text-align:center">
+    <a class="botao" href="https://www.instagram.com/kemillynanteslash/">
+      FALAR COM KEMILLY
+    </a>
+  </div>
+</section>
 
 <footer>
-KEMILLY NANTES — LASH DESIGNER<br>
-Beleza em cada detalhe.
+  KEMILLY NANTES — LASH DESIGNER<br>
+  Todos os direitos reservados.
 </footer>
 
-</div>
 </body>
 </html>
